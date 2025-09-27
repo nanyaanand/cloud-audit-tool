@@ -1,0 +1,32 @@
+{
+    "s3": [
+        {
+            "bucket": "public-bucket",
+            "issue": "Public access detected"
+        },
+        {
+            "bucket": "secure-bucket",
+            "issue": "No issues"
+        }
+    ],
+    "iam": [
+        {
+            "role": "AdminRole",
+            "issue": "Overly permissive policy detected (*:*)"
+        },
+        {
+            "role": "ReadOnlyRole",
+            "issue": "No issues"
+        }
+    ],
+    "mfa": [
+        {
+            "user": "root",
+            "issue": "MFA not enabled"
+        },
+        {
+            "user": "ananya",
+            "issue": "MFA enabled"
+        }
+    ]
+}
